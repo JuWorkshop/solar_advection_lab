@@ -1,0 +1,86 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "Solar Advection Lab",
+        "description": "Location and characteristics of your first panel string. You can add more strings later with the Configure button.",
+        "data": {
+          "latitude": "Latitude",
+          "longitude": "Longitude",
+          "peak_power_wc": "String peak power (Wp)",
+          "tilt": "Panel tilt (°)",
+          "azimuth": "Azimuth (0 = south, -90 = east, 90 = west)",
+          "loss_factor": "Overall efficiency factor (0.1 to 1)",
+          "scan_interval": "Update interval (seconds)"
+        }
+      }
+    }
+  },
+  "options": {
+    "step": {
+      "init": {
+        "title": "Solar Advection Lab",
+        "description": "What do you want to change?",
+        "menu_options": {
+          "general": "General settings",
+          "add_string": "Add a string",
+          "edit_string": "Edit a string",
+          "remove_string": "Remove a string"
+        }
+      },
+      "general": {
+        "title": "General settings",
+        "description": "Changes are applied on submit (the integration reloads).",
+        "data": {
+          "loss_factor": "Overall efficiency factor (0.1 to 1)",
+          "scan_interval": "Update interval (seconds)",
+          "calibration_enabled": "Automatically calibrate the forecast on satellite data (today and tomorrow)",
+          "advection_enabled": "Correct the forecast with upwind clouds (satellite)",
+          "shading_enabled": "Apply the shading mask (house, trees) to the forecast",
+          "advection_horizon": "Advection horizon (minutes)",
+          "learn_efficiency": "Learn the efficiency from real production (needs the production entity)",
+          "fill_low_sun": "Complete the shading mask at low sun heights (an obstacle seen higher also hides lower)",
+          "learn_shading": "Learn the shading mask from real production on clear skies (needs the production entity)",
+          "pv_entity": "Real production power entity (W or kW)",
+          "soc_entity": "Battery level entity in % (skips full-battery hours)",
+          "charge_limit_entity": "Maximum charge current entity in A (skips throttled hours)"
+        }
+      },
+      "add_string": {
+        "title": "Add a string",
+        "description": "A string is a group of panels with the same orientation.",
+        "data": {
+          "name": "String name",
+          "peak_power_wc": "String peak power (Wp)",
+          "tilt": "Panel tilt (°)",
+          "azimuth": "Azimuth (0 = south, -90 = east, 90 = west)"
+        }
+      },
+      "edit_string": {
+        "title": "Edit a string",
+        "data": {
+          "string": "String to edit"
+        }
+      },
+      "edit_string_details": {
+        "title": "Edit string",
+        "data": {
+          "name": "String name",
+          "peak_power_wc": "String peak power (Wp)",
+          "tilt": "Panel tilt (°)",
+          "azimuth": "Azimuth (0 = south, -90 = east, 90 = west)"
+        }
+      },
+      "remove_string": {
+        "title": "Remove a string",
+        "data": {
+          "string": "String to remove"
+        }
+      }
+    },
+    "abort": {
+      "last_string": "Cannot remove the last string: at least one is required.",
+      "unknown_string": "String not found."
+    }
+  }
+}

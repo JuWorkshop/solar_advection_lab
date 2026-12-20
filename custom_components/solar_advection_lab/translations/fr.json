@@ -1,0 +1,86 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "Solar Advection Lab",
+        "description": "Position et caractéristiques de ton premier string de panneaux. Tu pourras ajouter d'autres strings ensuite via le bouton « Configurer ».",
+        "data": {
+          "latitude": "Latitude",
+          "longitude": "Longitude",
+          "peak_power_wc": "Puissance crête du string (Wc)",
+          "tilt": "Inclinaison des panneaux (°)",
+          "azimuth": "Azimut (0 = sud, -90 = est, 90 = ouest)",
+          "loss_factor": "Coefficient de rendement global (0,1 à 1)",
+          "scan_interval": "Intervalle de mise à jour (secondes)"
+        }
+      }
+    }
+  },
+  "options": {
+    "step": {
+      "init": {
+        "title": "Solar Advection Lab",
+        "description": "Que veux-tu modifier ?",
+        "menu_options": {
+          "general": "Réglages généraux",
+          "add_string": "Ajouter un string",
+          "edit_string": "Modifier un string",
+          "remove_string": "Supprimer un string"
+        }
+      },
+      "general": {
+        "title": "Réglages généraux",
+        "description": "Les changements sont appliqués dès la validation (l'intégration se recharge).",
+        "data": {
+          "loss_factor": "Coefficient de rendement global (0,1 à 1)",
+          "scan_interval": "Intervalle de mise à jour (secondes)",
+          "calibration_enabled": "Caler automatiquement la prévision sur le satellite (aujourd'hui et demain)",
+          "advection_enabled": "Corriger la prévision avec les nuages en amont du vent (satellite)",
+          "shading_enabled": "Appliquer le masque d'ombres (maison, arbres) à la prévision",
+          "advection_horizon": "Horizon de l'advection (minutes)",
+          "learn_efficiency": "Apprendre le rendement sur la production réelle (nécessite l'entité de production)",
+          "fill_low_sun": "Compléter le masque d'ombres à faible hauteur (un obstacle vu plus haut cache aussi plus bas)",
+          "learn_shading": "Apprendre le masque d'ombres sur la production réelle, ciel dégagé (nécessite l'entité de production)",
+          "pv_entity": "Entité de la puissance réelle de production (W ou kW)",
+          "soc_entity": "Entité du niveau de batterie en % (écarte les heures batterie pleine)",
+          "charge_limit_entity": "Entité du courant de charge maximal en A (écarte les heures bridées)"
+        }
+      },
+      "add_string": {
+        "title": "Ajouter un string",
+        "description": "Un string est un groupe de panneaux de même orientation.",
+        "data": {
+          "name": "Nom du string",
+          "peak_power_wc": "Puissance crête du string (Wc)",
+          "tilt": "Inclinaison des panneaux (°)",
+          "azimuth": "Azimut (0 = sud, -90 = est, 90 = ouest)"
+        }
+      },
+      "edit_string": {
+        "title": "Modifier un string",
+        "data": {
+          "string": "String à modifier"
+        }
+      },
+      "edit_string_details": {
+        "title": "Modifier le string",
+        "data": {
+          "name": "Nom du string",
+          "peak_power_wc": "Puissance crête du string (Wc)",
+          "tilt": "Inclinaison des panneaux (°)",
+          "azimuth": "Azimut (0 = sud, -90 = est, 90 = ouest)"
+        }
+      },
+      "remove_string": {
+        "title": "Supprimer un string",
+        "data": {
+          "string": "String à supprimer"
+        }
+      }
+    },
+    "abort": {
+      "last_string": "Impossible de supprimer le dernier string : il en faut au moins un.",
+      "unknown_string": "String introuvable."
+    }
+  }
+}

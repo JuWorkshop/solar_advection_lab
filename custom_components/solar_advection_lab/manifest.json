@@ -1,0 +1,12 @@
+{
+  "domain": "solar_advection_lab",
+  "name": "Solar Advection Lab",
+  "codeowners": ["@JuWorkshop"],
+  "config_flow": true,
+  "documentation": "https://github.com/JuWorkshop/solar_advection_lab",
+  "integration_type": "service",
+  "iot_class": "cloud_polling",
+  "issue_tracker": "https://github.com/JuWorkshop/solar_advection_lab/issues",
+  "requirements": [],
+  "version": "0.5.0"
+}
